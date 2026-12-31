@@ -24,7 +24,7 @@ try:
 
 
         print(f"\nStudent: {student_name}")
-        print(f"Attendance Percentage: {percentage:.2f}%")
+        print(f"Attendance Percentage: {percentage:.2f}%"
 
         if percentage >= 75:
             print("Status: Allowed for exam")
